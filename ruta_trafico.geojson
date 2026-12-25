@@ -6,9 +6,9 @@
       "properties": {
         "name": "Tramo 1",
         "distancia_km": 14.38,
-        "tiempo_min": 27.5,
+        "tiempo_min": 21.0,
         "retraso_trafico_min": 0.0,
-        "actualizado": "2026-12-25 00:31 UTC"
+        "actualizado": "2026-12-25 06:58 UTC"
       },
       "geometry": {
         "type": "LineString",
